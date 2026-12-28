@@ -2,3 +2,21 @@
 AutogluonModels/
 __pycache__/
 .ipynb_checkpoints/
+*.pyc
+
+#jupyter
+.ipynb_checkpoints/
+
+#kaggle credentials
+kaggle.json
+.kaggle/
+data/
+*.zip
+
+#Autogluon trained Models
+AutogluonModels/
+
+#Generated submission Files
+submission.csv
+submission_new_features.csv
+submission_new_hpo.csv
